@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Gabarito', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    gap: 10px;
+}
+
+.navbar__s1__title {
+    color: #a435f0;
+}
+
+/* Search Box */
+.navbar__s2 {
+    padding: 10px 15px;
+    border: 1px solid black;
+    border-radius: 30px;
+    width: 60%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.navbar__s2 input {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+    background: transparent;
+}
+
+.navbar__s3 {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Categories */
+.categories {
+    display: flex;
+    padding: 10px;
+    border-bottom: 1px solid black;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.categories p {
+    background-color: #a435f0;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 30px;
+}
+
+/* Sales Image */
+.sales-image img {
+    width: 100%;
+    display: block;
+}
+
+/* Recommended */
+.recommended {
+    padding: 10px;
+}
+
+.recommended__container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.course-card {
+    width: calc(25% - 15px);
+}
+
+.course-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.course-card h3 {
+    margin-top: 5px;
+}
+
+.course-card p {
+    margin-top: 5px;
+}
+
+/* Topics */
+.topics {
+    padding: 10px;
+}
+
+.topics__container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.topics__container p {
+    border: solid gray 2px;
+    padding: 10px;
+    flex-grow: 1;
+    flex-basis: 25%;
+}
+
+/* Popular */
+.popular {
+    padding: 10px;
+}
+
+.popular__container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+/* Footer */
+.footer__one {
+    display: flex;
+    gap: 10px;
+}
+
+.footer__one p {
+    margin: 20px;
+}
+
+.footer__two {
+    margin: 20px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar__s2 {
+        width: 90%;
+    }
+
+    .navbar__s3 {
+        justify-content: center;
+    }
+
+    .categories {
+        flex-wrap: wrap;
+    }
+
+    .recommended__container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .course-card {
+        width: calc(50% - 8px);
+    }
+
+    .course-card img {
+        height: auto;
+    }
+}
